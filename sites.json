@@ -28,5 +28,23 @@
     "description": "Suivre les participants aux énévements",
     "url": "https://event.zgur.net",
     "icon": "📋"
+  },
+  {
+    "title": "Timer",
+    "description": "Un timer ultra simpliste",
+    "url": "https://timer.zgur.net",
+    "icon": "🕒"
+  },
+  {
+    "title": "Pomodoro Timer",
+    "description": "Un Pomodoro timer",
+    "url": "https://pomo.zgur.net",
+    "icon": "🍅"
+  },
+  {
+    "title": "Pictionnary like",
+    "description": "Une aide pour un jeu de Pictionnary, simpliste",
+    "url": "https://pict.zgur.net",
+    "icon": "🎨"
   }
 ]
