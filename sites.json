@@ -1,0 +1,68 @@
+[
+  {
+    "title": "IT Tools",
+    "description": "Une boite à outils pour développeurs",
+    "url": "https://it-tools.zgurl.fr",
+    "icon": "🔧"
+  },
+  {
+    "title": "Omnitools",
+    "description": "Une autre boite à outils, moins développeurs, plus bureautique",
+    "url": "https://omnitools.zgurl.fr/",
+    "icon": "🔩"
+  },
+  {
+    "title": "HTTP Bin",
+    "description": "Faut-il encore le présenter ?",
+    "url": "https://httpbin.zgurl.fr",
+    "icon": "🪣"
+  },
+  {
+    "title": "Uptime Kuma",
+    "description": "Tracker de dispo de sites webs",
+    "url": "https://kuma.zgurl.fr",
+    "icon": "🔎"
+  },
+  {
+    "title": "HTTP Bin",
+    "description": "Faut-il encore le présenter ?",
+    "url": "https://httpbin.zgurl.fr",
+    "icon": "🪣"
+  },
+  {
+    "title": "Uptime Kuma",
+    "description": "Tracker de dispo de sites webs",
+    "url": "https://kuma.zgurl.fr",
+    "icon": "🔎"
+  },
+  {
+    "title": "HTTP Bin",
+    "description": "Faut-il encore le présenter ?",
+    "url": "https://httpbin.zgurl.fr",
+    "icon": "🪣"
+  },
+  {
+    "title": "Uptime Kuma",
+    "description": "Tracker de dispo de sites webs",
+    "url": "https://kuma.zgurl.fr",
+    "icon": "🔎"
+  },
+  {
+    "title": "HTTP Bin",
+    "description": "Faut-il encore le présenter ?",
+    "url": "https://httpbin.zgurl.fr",
+    "icon": "🪣"
+  },
+  {
+    "title": "Uptime Kuma",
+    "description": "Tracker de dispo de sites webs",
+    "url": "https://kuma.zgurl.fr",
+    "icon": "🔎"
+  },
+  {
+    "title": "Événements",
+    "description": "Suivre les participants aux énévements",
+    "url": "https://event.zgur.net",
+    "icon": "📋"
+  }
+]
