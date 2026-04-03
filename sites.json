@@ -24,42 +24,6 @@
     "icon": "🔎"
   },
   {
-    "title": "HTTP Bin",
-    "description": "Faut-il encore le présenter ?",
-    "url": "https://httpbin.zgurl.fr",
-    "icon": "🪣"
-  },
-  {
-    "title": "Uptime Kuma",
-    "description": "Tracker de dispo de sites webs",
-    "url": "https://kuma.zgurl.fr",
-    "icon": "🔎"
-  },
-  {
-    "title": "HTTP Bin",
-    "description": "Faut-il encore le présenter ?",
-    "url": "https://httpbin.zgurl.fr",
-    "icon": "🪣"
-  },
-  {
-    "title": "Uptime Kuma",
-    "description": "Tracker de dispo de sites webs",
-    "url": "https://kuma.zgurl.fr",
-    "icon": "🔎"
-  },
-  {
-    "title": "HTTP Bin",
-    "description": "Faut-il encore le présenter ?",
-    "url": "https://httpbin.zgurl.fr",
-    "icon": "🪣"
-  },
-  {
-    "title": "Uptime Kuma",
-    "description": "Tracker de dispo de sites webs",
-    "url": "https://kuma.zgurl.fr",
-    "icon": "🔎"
-  },
-  {
     "title": "Événements",
     "description": "Suivre les participants aux énévements",
     "url": "https://event.zgur.net",
