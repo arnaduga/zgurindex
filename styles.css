@@ -232,30 +232,47 @@ header h1 {
     }
 
     .cards-grid {
-        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
         gap: 1rem;
     }
 
     .card {
-        padding: 1.25rem;
+        padding: 1.5rem;
     }
 
     .card-icon {
-        font-size: 2rem;
+        font-size: 2.2rem;
     }
 
     .card-title {
-        font-size: 1.1rem;
+        font-size: 1.15rem;
     }
 
     .card-description {
-        font-size: 0.85rem;
+        font-size: 0.88rem;
     }
 }
 
 @media (max-width: 480px) {
     .cards-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1rem;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+
+    .card-icon {
+        font-size: 2.5rem;
+    }
+
+    .card-title {
+        font-size: 1.25rem;
+    }
+
+    .card-description {
+        font-size: 0.9rem;
     }
 
     .footer-content {
