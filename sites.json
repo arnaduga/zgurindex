@@ -46,5 +46,23 @@
     "description": "Une aide pour un jeu de Pictionnary, simpliste",
     "url": "https://pict.zgur.net",
     "icon": "🎨"
+  },
+  {
+    "title": "Erugo",
+    "description": "Un site de partage de gros fichiers, comme WeTransfer",
+    "url": "https://erugo.zgurl.fr",
+    "icon": "📂"
+  },
+  {
+    "title": "Excalidraw",
+    "description": "Un tableau blanc collaboratif pour dessiner des schémas",
+    "url": "https://draw.zgurl.fr",
+    "icon": "✏️"
+  },
+  {
+    "title": "QuizDock",
+    "description": "Créer et animer des quiz en direct",
+    "url": "https://quiz.zgurl.fr",
+    "icon": "❓"
   }
 ]
