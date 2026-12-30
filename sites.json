@@ -64,5 +64,11 @@
     "description": "Créer et animer des quiz en direct",
     "url": "https://quiz.zgurl.fr",
     "icon": "❓"
+  },
+  {
+    "title": "Orbite",
+    "description": "Un timer ludique, type pomodoro/crhono/timer, au choix",
+    "url": "https://orbite.zgur.net/",
+    "icon": "🌏"
   }
 ]
